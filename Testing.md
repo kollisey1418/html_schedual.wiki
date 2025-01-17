@@ -1,0 +1,1 @@
+1. [Beta-test Check list](https://docs.google.com/spreadsheets/d/14WmwApsEwHXwkUXfZ82NARJXLKMXu6fzK-qc9eZ2DXQ/edit?usp=drive_link)
