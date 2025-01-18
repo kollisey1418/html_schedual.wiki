@@ -1,1 +1,2 @@
 1. [Alpha-test Report TestRail](https://drive.google.com/file/d/1yvwZJCYIi5vC_jZDY94WqRPLPK0VQpEh/view?usp=drive_link)
+2. [Beta-test Report Qase 18.01.25 ПК тест](https://drive.google.com/file/d/1iyTZudbHCYYnCLN3TV2-bCV-w9h9rVdG/view?usp=drive_link)
